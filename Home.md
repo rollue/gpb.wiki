@@ -32,3 +32,6 @@
 
 ## 기타
 * 스터디를 진행할 본 레포의 형식은 [8percent팀의 tsd 스터디 관련 레포](https://github.com/8percent/tsd)를 참고했습니다.
+
+## 코드 다운로드
+* [책 속 코드 모음](https://github.com/packtpublishing/go-programming-blueprints)

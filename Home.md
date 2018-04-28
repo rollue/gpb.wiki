@@ -19,7 +19,7 @@
   * 위 준비 내용은 이틀 전 24:00 까지 GitHub 에 올려서 공유 될수 있도록 합니다.
 
 ## 스터디 스케쥴
-* https://docs.google.com/spreadsheets/d/1mSf9Q0NJKtn4kBZZ5tbRwItitS917DK-a2iUDKrzM98/edit#gid=0
+* https://docs.google.com/spreadsheets/d/1QmZ389ou6MK0BESbu41kHBfS7hEN-9TAWl8BwhNxl1g/edit?usp=sharing
 
 ## 어떤 결과물을 낼 것인가?
 * 매 스터디
